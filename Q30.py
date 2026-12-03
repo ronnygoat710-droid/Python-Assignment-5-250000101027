@@ -1,0 +1,5 @@
+filename = input("Enter file name: ")
+file = open(filename, "w")
+file.write("Testing close method.")
+file.close()
+print("Is file closed?", file.closed)
